@@ -1,0 +1,22 @@
+{
+  "relationships_following": [
+    {
+      "title": "example_user_1",
+      "string_list_data": [
+        {
+          "href": "https://www.instagram.com/_u/example_user_1",
+          "timestamp": 1234567890
+        }
+      ]
+    },
+    {
+      "title": "example_user_2",
+      "string_list_data": [
+        {
+          "href": "https://www.instagram.com/_u/example_user_2",
+          "timestamp": 1234567891
+        }
+      ]
+    }
+  ]
+}
